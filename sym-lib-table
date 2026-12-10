@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Breesp")(type "KiCad")(uri "${KIPRJMOD}/Breesp.kicad_sym")(options "")(descr "Breesp hardware symbols"))
+)
