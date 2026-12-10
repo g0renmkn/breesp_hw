@@ -1,0 +1,9 @@
+# KiCad local settings, locks, and backups
+*.kicad_prl
+~*.lck
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+_autosave-*
+fp-info-cache
