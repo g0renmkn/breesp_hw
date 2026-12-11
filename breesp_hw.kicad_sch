@@ -8940,7 +8940,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
 			(at 138.43 45.72 90)
 			(effects
 				(font
@@ -10746,7 +10746,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
 			(at 149.86 45.72 90)
 			(effects
 				(font
